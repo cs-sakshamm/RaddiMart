@@ -66,7 +66,7 @@ export default function DashboardConsumer() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={'consumer'} />
-          <h1>Consumer dashboard</h1>
+          <h1>Consumer Dashboard</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
