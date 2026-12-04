@@ -95,12 +95,12 @@ export default function DashboardCollector() {
           <section className="dashboard-section">
             <h2>Collector access required</h2>
             <p>
-              The collector marketplace is available to approved local collectors only. Your current
+              The collector marketplace is available to local collector accounts only. Your current
               role is <strong>{profile?.active_role || 'consumer'}</strong>.
             </p>
             <p>
-              If you collect scrap in your area, you can request collector access. An administrator
-              reviews every request.
+              If you collect scrap in your area, you can add the collector role yourself. It is
+              activated immediately — no administrator review is needed.
             </p>
             <div className="form-actions">
               <button className="btn btn-primary" onClick={() => navigate('/role-request')}>

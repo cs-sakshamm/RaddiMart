@@ -1,6 +1,6 @@
 import DashboardNav from './DashboardNav';
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { getSupabaseClient } from '../lib/supabase';
 import { fetchConsumerListings, fetchOwnProfile } from '../lib/listingsApi';
 import { formatDate, formatWeight, statusLabel } from '../lib/listings';
@@ -8,6 +8,10 @@ import { materialImage } from '../lib/materials';
 
 export default function DashboardConsumer() {
   const navigate = useNavigate();
+  const location = useLocation();
+  // Set once by the signup flow. A consumer account is active immediately, so
+  // this is the only confirmation the new account needs.
+  const signupNotice = location.state?.notice;
   const supabase = getSupabaseClient();
 
   const [profile, setProfile] = useState(null);
@@ -93,6 +97,7 @@ export default function DashboardConsumer() {
       </header>
 
       <main className="dashboard-main">
+        {signupNotice && <p className="hint" role="status">{signupNotice}</p>}
         <section className="dashboard-section" aria-labelledby="summary-heading">
           <h2 id="summary-heading">Summary</h2>
           <div className="summary-grid">

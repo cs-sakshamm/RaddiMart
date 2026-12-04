@@ -2,17 +2,17 @@
   --color-brand: #107357;
   --color-brand-dark: #0b5944;
   --color-brand-pale: #e8f4ef;
-  --color-background: #f7f9f8;
+  --color-background: #f4f2ea;
   --color-surface: #ffffff;
-  --color-ink: #1f2937;
-  --color-ink-soft: #66736d;
+  --color-ink: #161e1a;
+  --color-ink-soft: #4c5750;
   --color-error: #b42318;
   --color-success: #107357;
-  --color-focus: #0b5944;
-  --color-rule: #d8e4de;
+  --color-focus: #0b4b3a;
+  --color-rule: #dcd8cb;
   --color-on-brand: #ffffff;
   --color-error-pale: #fdf3f2;
-  --color-scrim: #0f172a;
+  --color-scrim: #08211a;
 
   --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
@@ -22,6 +22,40 @@
 :root {
   color-scheme: light;
 
+  /* Brand ---------------------------------------------------- */
+  --color-brand: #107357;
+  --color-brand-dark: #0b4b3a;
+  --color-brand-deep: #082f25;
+  --color-brand-pale: #e4f0e8;
+  --color-on-brand: #ffffff;
+
+  /* Warm paper surfaces ------------------------------------- */
+  --color-background: #f4f2ea;
+  --color-surface: #ffffff;
+  --color-paper-2: #eae7dc;
+  --color-mint: #eef5f0;
+
+  /* Text ------------------------------------------------------ */
+  --color-ink: #161e1a;
+  --color-ink-soft: #4c5750;
+  --color-muted: #6a746d;
+
+  /* Lines ----------------------------------------------------- */
+  --color-rule: #dcd8cb;
+  --color-rule-strong: #c3bfaf;
+
+  /* States ---------------------------------------------------- */
+  --color-error: #b42318;
+  --color-error-pale: #fdf3f2;
+  --color-success: #107357;
+  --color-warning: #8a5a00;
+  --color-warning-pale: #fbf3e3;
+  --color-info: #2f4f6f;
+  --color-info-pale: #eef3f8;
+  --color-focus: #0b4b3a;
+  --color-scrim: #08211a;
+
+  /* Spacing --------------------------------------------------- */
   --space-3xs: 2px;
   --space-2xs: 4px;
   --space-xs: 8px;
@@ -30,7 +64,9 @@
   --space-lg: 24px;
   --space-xl: 40px;
   --space-2xl: 64px;
+  --space-3xl: 96px;
 
+  /* Type scale ------------------------------------------------ */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-md: 1rem;
@@ -38,31 +74,48 @@
   --text-xl: 1.44rem;
   --text-2xl: 1.728rem;
   --text-3xl: 2.074rem;
+  --text-display: clamp(2.55rem, 6vw, 5rem);
+  --text-section: clamp(1.9rem, 3.4vw, 3.1rem);
+  --text-title: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-lead: clamp(1.125rem, 1.6vw, 1.375rem);
 
+  /* Motion ---------------------------------------------------- */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-micro: 120ms;
+  --dur-micro: 140ms;
   --dur-short: 220ms;
+  --dur-long: 420ms;
 
-  --container: 1440px;
-  --gutter: 64px;
-  --gap-columns: 32px;
+  /* Layout ---------------------------------------------------- */
+  --container: 1320px;
+  --gutter: 44px;
+  --gap-columns: 24px;
+  --tracking-display: -0.03em;
 
+  /* Shape ----------------------------------------------------- */
+  --radius-card: 16px;
+  --radius-input: 10px;
+  --radius-pill: 999px;
+  --shadow-raised: 0 18px 40px -24px rgb(8 33 26 / 0.35);
+
+  /* Layers ---------------------------------------------------- */
   --z-base: 1;
   --z-raised: 10;
   --z-sticky: 200;
+  --z-sticky-nav: 300;
   --z-modal: 400;
+  --z-toast: 500;
 }
 
 @media (max-width: 60rem) {
   :root {
-    --gutter: 24px;
-    --gap-columns: 24px;
+    --gutter: 26px;
+    --gap-columns: 20px;
   }
 }
 
 @media (max-width: 40rem) {
   :root {
-    --gutter: 16px;
+    --gutter: 18px;
     --gap-columns: 16px;
   }
 }

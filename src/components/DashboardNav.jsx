@@ -3,21 +3,21 @@ import { BrandMark } from './BrandMark';
 
 const ROLE_LINKS = {
   consumer: [
-    { to: '/dashboard/consumer', label: 'Dashboard' },
+    { to: '/dashboard/consumer', label: 'Overview' },
     { to: '/dashboard/create-listing', label: 'New listing' },
   ],
   collector: [
-    { to: '/dashboard/collector', label: 'Dashboard' },
+    { to: '/dashboard/collector', label: 'Overview' },
     { to: '/collector/marketplace', label: 'Marketplace' },
     { to: '/collector/pickups', label: 'Pickups' },
   ],
   aggregator: [
-    { to: '/dashboard/aggregator', label: 'Dashboard' },
+    { to: '/dashboard/aggregator', label: 'Overview' },
     { to: '/aggregator/inventory', label: 'Inventory' },
     { to: '/aggregator/offers', label: 'Offers' },
   ],
   recycler: [
-    { to: '/dashboard/recycler', label: 'Dashboard' },
+    { to: '/dashboard/recycler', label: 'Overview' },
     { to: '/recycler/offers', label: 'Offers' },
     { to: '/recycler/facility', label: 'Facility' },
   ],
@@ -52,6 +52,8 @@ export function DashboardNav({ role }) {
             {link.label}
           </NavLink>
         ))}
+      </nav>
+      <div className="dashboard-actions">
         <NavLink
           to="/profile"
           className={({ isActive }) => `dashboard-nav-link${isActive ? ' is-active' : ''}`}
@@ -65,7 +67,7 @@ export function DashboardNav({ role }) {
         >
           Sign out
         </button>
-      </nav>
+      </div>
     </div>
   );
 }

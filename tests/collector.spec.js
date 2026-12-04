@@ -193,7 +193,7 @@ test.describe('Collector marketplace', () => {
     try {
       await signIn(page, fixture.consumerEmail);
       await page.goto('/role-request');
-      await expect(page.getByRole('heading', { name: 'Request another role' })).toBeVisible();
+      await expect(page.getByRole('heading', { name: 'Add a role to your account' })).toBeVisible();
 
       await page.getByLabel('Role requested').selectOption('local_collector');
       await page.getByLabel('Your name').fill('E2E Consumer');

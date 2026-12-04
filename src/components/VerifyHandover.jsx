@@ -86,7 +86,7 @@ export default function VerifyHandover() {
           <article className="verify-card">
             <div className="verify-intro">
               <div>
-                <p className="verify-kicker">Record verified</p>
+                <p className="verify-kicker">Record found</p>
                 <h1>Material handover completed</h1>
                 <p>
                   This is a read-only digital handover record for material transferred through

@@ -9,13 +9,6 @@ export default function AuthLayout({ title, subtitle, children, image = '/images
       <div className="auth-shell">
         <aside className="auth-aside" aria-label="About RADDIMART">
           <BrandMark className="auth-aside-logo" alt="RADDIMART" />
-          <div className="auth-aside-copy">
-            <h2>Every scrap handover, on the record.</h2>
-            <p>
-              RADDIMART connects households, local collectors, aggregators and recyclers in one
-              traceable chain, from the first listing to the confirmed handover.
-            </p>
-          </div>
           <img
             className="auth-aside-image"
             src={image}
@@ -27,6 +20,19 @@ export default function AuthLayout({ title, subtitle, children, image = '/images
             height="752"
             decoding="async"
           />
+          <div className="auth-aside-copy">
+            <h2>Every scrap handover, on the record.</h2>
+            <p>
+              RADDIMART connects households, local collectors, aggregators and recyclers in one
+              traceable chain, from the first listing to the confirmed handover.
+            </p>
+            <ul className="auth-aside-chain">
+              <li>Listing</li>
+              <li>Collection</li>
+              <li>Aggregation</li>
+              <li>Recovery</li>
+            </ul>
+          </div>
         </aside>
 
         <div className="auth-panel">

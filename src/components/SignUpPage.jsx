@@ -83,7 +83,12 @@ export default function SignUpPage() {
       // profile row is created by the handle_new_user() trigger as part of the
       // same auth.users insert, so it is already readable here.
       const { role } = await fetchActiveRole(supabase, result.session.user.id);
-      navigate(`/dashboard/${role || 'consumer'}`, { replace: true });
+      // A consumer account is active immediately, so the dashboard is opened
+      // with a plain success confirmation and no approval step.
+      navigate(`/dashboard/${role || 'consumer'}`, {
+        replace: true,
+        state: { notice: 'Your account has been created successfully. Welcome to RaddiMart!' },
+      });
     } catch {
       setError('Something went wrong while creating the account. Please try again.');
     } finally {

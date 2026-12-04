@@ -80,7 +80,7 @@ function Popup() {
           Close
         </button>
         <h2 id="popup-title" className="popup-heading">
-          WHY RADDIMART EXISTS?
+          WHY RaddiMart EXISTS?
         </h2>
         <div className="popup-sections">
           <section className="popup-section">
