@@ -110,7 +110,7 @@ export default function RecyclerFacility() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role="recycler" />
-          <h1>Facility profile</h1>
+          <h1>Facility Profile</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -127,7 +127,7 @@ export default function RecyclerFacility() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={profile?.active_role || 'consumer'} />
-          <h1>Facility profile</h1>
+          <h1>Facility Profile</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -146,7 +146,7 @@ export default function RecyclerFacility() {
     <div className="dashboard-page" aria-label="Recycler facility profile">
       <header className="dashboard-header">
         <DashboardNav role="recycler" />
-        <h1>Facility profile</h1>
+        <h1>Facility Profile</h1>
         <p>Aggregators use this profile to choose where material offers are sent.</p>
       </header>
 
@@ -155,7 +155,7 @@ export default function RecyclerFacility() {
         {actionError && <p className="form-error" role="alert">{actionError}</p>}
 
         <section className="dashboard-section">
-          <h2>Verification status</h2>
+          <h2>Verification Status</h2>
           <p>
             <span className={`status-pill status-${facility?.verification_status || 'pending'}`}>
               {verificationLabel(facility?.verification_status)}
@@ -168,7 +168,7 @@ export default function RecyclerFacility() {
         </section>
 
         <section className="dashboard-section">
-          <h2>{facility ? 'Update facility details' : 'Create your facility'}</h2>
+          <h2>{facility ? 'Update Facility Details' : 'Create Your Facility'}</h2>
           <form className="listing-form" onSubmit={handleSubmit}>
             <div className="form-group">
               <label htmlFor="facility-name">Facility name</label>

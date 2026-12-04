@@ -119,7 +119,7 @@ export default function CollectorMarketplace() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={'collector'} />
-          <h1>Collector marketplace</h1>
+          <h1>Collector Marketplace</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -138,13 +138,13 @@ export default function CollectorMarketplace() {
     <div className="dashboard-page" aria-label="Collector marketplace">
       <header className="dashboard-header">
         <DashboardNav role={'collector'} />
-        <h1>Available scrap listings</h1>
+        <h1>Available Scrap Listings</h1>
         <p>Browse open consumer listings and accept the pickups you can cover.</p>
       </header>
 
       <main className="dashboard-main">
         <section className="dashboard-section" aria-labelledby="filters-heading">
-          <h2 id="filters-heading">Filter listings</h2>
+          <h2 id="filters-heading">Filter Listings</h2>
           <div className="filter-grid">
             <div className="form-group">
               <label htmlFor="filter-category">Category</label>

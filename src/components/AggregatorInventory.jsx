@@ -137,7 +137,7 @@ export default function AggregatorInventory() {
         {actionError && <p className="form-error" role="alert">{actionError}</p>}
 
         <section className="dashboard-section" aria-labelledby="lot-filters">
-          <h2 id="lot-filters">Filter lots</h2>
+          <h2 id="lot-filters">Filter Lots</h2>
           <div className="filter-grid">
             <div className="form-group">
               <label htmlFor="lot-scope">Inventory view</label>

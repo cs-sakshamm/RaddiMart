@@ -348,11 +348,9 @@ p {
   gap: 5px;
   align-content: start;
   padding: 16px 20px 0 0;
-  border-right: 1px solid color-mix(in oklab, var(--color-on-brand) 16%, transparent);
 }
 
 .hero-chain li:last-child {
-  border-right: 0;
   padding-right: 0;
 }
 
@@ -2200,10 +2198,6 @@ p {
     padding: 12px 14px 0 0;
   }
 
-  .hero-chain li:nth-child(2) {
-    border-right: 0;
-  }
-
   .hero-chain li:nth-child(3),
   .hero-chain li:nth-child(4) {
     padding-top: 12px;
@@ -2321,12 +2315,7 @@ p {
 
   .hero-chain li {
     padding: 10px 0;
-    border-right: 0;
     border-top: 1px solid color-mix(in oklab, var(--color-on-brand) 16%, transparent);
-  }
-
-  .hero-chain li:nth-child(2) {
-    border-right: 0;
   }
 
   .hero-chain li:first-child {

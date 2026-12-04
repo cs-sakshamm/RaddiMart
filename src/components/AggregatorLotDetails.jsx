@@ -176,7 +176,7 @@ export default function AggregatorLotDetails() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role="aggregator" />
-          <h1>Material lot</h1>
+          <h1>Material Lot</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -193,7 +193,7 @@ export default function AggregatorLotDetails() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={profile?.active_role || 'consumer'} />
-          <h1>Material lot</h1>
+          <h1>Material Lot</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -216,7 +216,7 @@ export default function AggregatorLotDetails() {
       <header className="dashboard-header">
         <DashboardNav role="aggregator" />
         <p className="lot-code">{formatLotCode(lot.lot_code)}</p>
-        <h1>{lot.category?.name || 'Material lot'}</h1>
+        <h1>{lot.category?.name || 'Material Lot'}</h1>
         <p>{intake ? 'Awaiting aggregator intake' : 'In your inventory'}</p>
       </header>
 
@@ -253,7 +253,7 @@ export default function AggregatorLotDetails() {
 
         {intake && (
           <section className="dashboard-section">
-            <h2>Receive this lot</h2>
+            <h2>Receive This Lot</h2>
             <p>
               Receiving the lot assigns it to your inventory. Only one aggregator can receive a lot,
               and the assignment is enforced by the database.
@@ -266,7 +266,7 @@ export default function AggregatorLotDetails() {
 
         {owned && acceptedOffer && (
           <section className="dashboard-section">
-            <h2>Accepted offer</h2>
+            <h2>Accepted Offer</h2>
             <div className="price-panel">
               <strong>{offerStatusLabel(acceptedOffer.status)}</strong>
               <p>
@@ -291,7 +291,7 @@ export default function AggregatorLotDetails() {
 
         {owned && !acceptedOffer && (
           <section className="dashboard-section" aria-labelledby="offer-heading">
-            <h2 id="offer-heading">Offer to a recycler</h2>
+            <h2 id="offer-heading">Offer to a Recycler</h2>
             {liveOffer ? (
               <>
                 {latestOffer?.status === 'REJECTED_BY_RECYCLER' && (
@@ -405,7 +405,7 @@ export default function AggregatorLotDetails() {
         )}
 
         <section className="dashboard-section">
-          <h2>Offer history</h2>
+          <h2>Offer History</h2>
           {offers.length === 0 ? (
             <p className="empty-state">No offers have been sent for this lot.</p>
           ) : (

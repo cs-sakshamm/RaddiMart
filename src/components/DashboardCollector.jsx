@@ -62,7 +62,7 @@ export default function DashboardCollector() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={'collector'} />
-          <h1>Collector dashboard</h1>
+          <h1>Collector Dashboard</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -89,7 +89,7 @@ export default function DashboardCollector() {
       <div className="dashboard-page" aria-label="Collector dashboard">
         <header className="dashboard-header">
           <DashboardNav role={'collector'} />
-          <h1>Collector dashboard</h1>
+          <h1>Collector Dashboard</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -122,7 +122,7 @@ export default function DashboardCollector() {
     <div className="dashboard-page" aria-label="Collector dashboard">
       <header className="dashboard-header">
         <DashboardNav role={'collector'} />
-        <h1>Collector dashboard</h1>
+        <h1>Collector Dashboard</h1>
         <p>{profile.full_name ? `Welcome, ${profile.full_name}` : 'Welcome back'}</p>
       </header>
 

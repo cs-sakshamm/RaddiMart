@@ -92,7 +92,7 @@ export default function DashboardConsumer() {
     <div className="dashboard-page" aria-label="Consumer dashboard">
       <header className="dashboard-header">
         <DashboardNav role={'consumer'} />
-        <h1>Consumer dashboard</h1>
+        <h1>Consumer Dashboard</h1>
         <p>{profile?.full_name ? `Welcome, ${profile.full_name}` : 'Welcome back'}</p>
       </header>
 

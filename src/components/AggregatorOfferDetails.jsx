@@ -206,7 +206,7 @@ export default function AggregatorOfferDetails() {
       <header className="dashboard-header">
         <DashboardNav role="aggregator" />
         <p className="lot-code">{formatLotCode(offer.lot?.lot_code)}</p>
-        <h1>{offer.lot?.category?.name || 'Material offer'}</h1>
+        <h1>{offer.lot?.category?.name || 'Material Offer'}</h1>
         <p className="offer-origin">
           <span>To {offer.recycler?.facility_name || 'a recycler facility'}</span>
           <span className={`status-pill status-${offer.status.toLowerCase()}`}>
@@ -222,7 +222,7 @@ export default function AggregatorOfferDetails() {
         <div className="offer-detail-layout">
           <div className="offer-detail-main">
             <section className="dashboard-section">
-              <h2>Material and offer</h2>
+              <h2>Material and Offer</h2>
               <div className="offer-summary">
                 <img
                   className="offer-image"
@@ -262,7 +262,7 @@ export default function AggregatorOfferDetails() {
 
             {handover && (
               <section className="dashboard-section">
-                <h2>Handover record</h2>
+                <h2>Handover Record</h2>
                 <dl className="detail-list">
                   <dt>Handover date</dt>
                   <dd>{formatDateTime(handover.handover_timestamp)}</dd>
@@ -290,13 +290,13 @@ export default function AggregatorOfferDetails() {
             )}
 
             <section className="dashboard-section">
-              <h2>Offer history</h2>
+              <h2>Offer History</h2>
               <OfferTimeline events={events} />
             </section>
           </div>
 
           <aside className="offer-action-panel" aria-label="Handover and payment actions">
-            <h2>Next action</h2>
+            <h2>Next Action</h2>
 
             {offer.status === 'OFFERED_TO_RECYCLER' && (
               <div className="action-note">

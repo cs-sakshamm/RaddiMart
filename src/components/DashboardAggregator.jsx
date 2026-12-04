@@ -90,7 +90,7 @@ export default function DashboardAggregator() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role="aggregator" />
-          <h1>Aggregator dashboard</h1>
+          <h1>Aggregator Dashboard</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -117,7 +117,7 @@ export default function DashboardAggregator() {
       <div className="dashboard-page" aria-label="Aggregator dashboard">
         <header className="dashboard-header">
           <DashboardNav role={profile?.active_role || 'consumer'} />
-          <h1>Aggregator dashboard</h1>
+          <h1>Aggregator Dashboard</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -147,7 +147,7 @@ export default function DashboardAggregator() {
     <div className="dashboard-page" aria-label="Aggregator dashboard">
       <header className="dashboard-header">
         <DashboardNav role="aggregator" />
-        <h1>Aggregator dashboard</h1>
+        <h1>Aggregator Dashboard</h1>
         <p>{profile.full_name ? `Welcome, ${profile.full_name}` : 'Welcome back'}</p>
       </header>
 

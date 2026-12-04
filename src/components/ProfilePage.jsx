@@ -92,7 +92,7 @@ export default function ProfilePage() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={profile?.active_role} />
-          <h1>My profile</h1>
+          <h1>My Profile</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -118,7 +118,7 @@ export default function ProfilePage() {
     <div className="dashboard-page" aria-label="Profile page">
       <header className="dashboard-header">
         <DashboardNav role={profile?.active_role} />
-        <h1>My profile</h1>
+        <h1>My Profile</h1>
         <p>Your account details and current role.</p>
       </header>
 

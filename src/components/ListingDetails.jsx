@@ -221,7 +221,7 @@ export default function ListingDetails() {
     <div className="dashboard-page" aria-label="Listing details">
       <header className="dashboard-header">
         <DashboardNav role={profile?.active_role || 'consumer'} />
-        <h1>{listing.category?.name || 'Scrap listing'}</h1>
+        <h1>{listing.category?.name || 'Scrap Listing'}</h1>
         <p>
           Status: <strong>{statusLabel(listing.status)}</strong>
         </p>
@@ -286,7 +286,7 @@ export default function ListingDetails() {
 
         {isConsumer && (
           <section className="dashboard-section">
-            <h2>Manage listing</h2>
+            <h2>Manage Listing</h2>
             {editing ? (
               <form
                 className="listing-form"
@@ -390,7 +390,7 @@ export default function ListingDetails() {
 
         {isAssignedCollector && (
           <section className="dashboard-section">
-            <h2>Pickup actions</h2>
+            <h2>Pickup Actions</h2>
             {listing.status === 'ACCEPTED' && (
               <>
                 <div className="form-group">
@@ -432,7 +432,7 @@ export default function ListingDetails() {
 
         {!isConsumer && !isAssignedCollector && (
           <section className="dashboard-section">
-            <h2>Accept this pickup</h2>
+            <h2>Accept This Pickup</h2>
             {canClaim ? (
               <>
                 <p>

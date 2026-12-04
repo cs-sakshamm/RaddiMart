@@ -186,7 +186,7 @@ export default function RecyclerOfferDetails() {
       <header className="dashboard-header">
         <DashboardNav role="recycler" />
         <p className="lot-code">{formatLotCode(offer.lot?.lot_code)}</p>
-        <h1>{offer.lot?.category?.name || 'Material offer'}</h1>
+        <h1>{offer.lot?.category?.name || 'Material Offer'}</h1>
         <p className="offer-origin">
           <span>From {offer.lot?.pickup_zone || 'the aggregator’s inventory'}</span>
           <span className={`status-pill status-${offer.status.toLowerCase()}`}>
@@ -202,7 +202,7 @@ export default function RecyclerOfferDetails() {
         <div className="offer-detail-layout">
           <div className="offer-detail-main">
             <section className="dashboard-section">
-              <h2>Material and offer</h2>
+              <h2>Material and Offer</h2>
               <div className="offer-summary">
                 <img
                   className="offer-image"
@@ -238,13 +238,13 @@ export default function RecyclerOfferDetails() {
             </section>
 
             <section className="dashboard-section">
-              <h2>Offer history</h2>
+              <h2>Offer History</h2>
               <OfferTimeline events={events} />
             </section>
           </div>
 
           <aside className="offer-action-panel" aria-label="Offer actions">
-            <h2>Your response</h2>
+            <h2>Your Response</h2>
 
             {offer.status === 'OFFERED_TO_RECYCLER' && canRespond && (
               <>

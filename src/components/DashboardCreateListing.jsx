@@ -127,7 +127,7 @@ export default function DashboardCreateListing() {
     <div className="dashboard-page" aria-label="Create scrap listing page">
       <header className="dashboard-header">
         <DashboardNav role={'consumer'} />
-        <h1>Create scrap listing</h1>
+        <h1>Create Scrap Listing</h1>
         <p>Tell collectors what you have and where it can be collected.</p>
       </header>
 

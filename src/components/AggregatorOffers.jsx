@@ -180,7 +180,7 @@ export default function AggregatorOffers() {
         </section>
 
         <section className="dashboard-section">
-          <h2>Filter offers</h2>
+          <h2>Filter Offers</h2>
           <div className="filter-grid">
             <div className="form-group">
               <label htmlFor="offer-status">Status</label>

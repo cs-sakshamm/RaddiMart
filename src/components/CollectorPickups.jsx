@@ -81,7 +81,7 @@ export default function CollectorPickups() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={'collector'} />
-          <h1>Pickup management</h1>
+          <h1>Pickup Management</h1>
         </header>
         <main className="dashboard-main">
           <p className="form-error" role="alert">{error}</p>
@@ -98,7 +98,7 @@ export default function CollectorPickups() {
       <div className="dashboard-page">
         <header className="dashboard-header">
           <DashboardNav role={'collector'} />
-          <h1>Pickup management</h1>
+          <h1>Pickup Management</h1>
         </header>
         <main className="dashboard-main">
           <section className="dashboard-section">
@@ -196,7 +196,7 @@ export default function CollectorPickups() {
     <div className="dashboard-page" aria-label="Collector pickup management">
       <header className="dashboard-header">
         <DashboardNav role={'collector'} />
-        <h1>Pickup management</h1>
+        <h1>Pickup Management</h1>
         <p>Accept open pickup requests and record collections after they happen.</p>
       </header>
 
@@ -204,7 +204,7 @@ export default function CollectorPickups() {
         {actionError && <p className="form-error" role="alert">{actionError}</p>}
 
         <section className="dashboard-section" aria-labelledby="pending-heading">
-          <h2 id="pending-heading">Pending pickup requests</h2>
+          <h2 id="pending-heading">Pending Pickup Requests</h2>
           {pending.length === 0 ? (
             <p className="empty-state">No pending pickup requests right now.</p>
           ) : (
@@ -213,7 +213,7 @@ export default function CollectorPickups() {
         </section>
 
         <section className="dashboard-section" aria-labelledby="accepted-pickups-heading">
-          <h2 id="accepted-pickups-heading">Accepted pickups</h2>
+          <h2 id="accepted-pickups-heading">Accepted Pickups</h2>
           {accepted.length === 0 ? (
             <p className="empty-state">You have no accepted pickups in progress.</p>
           ) : (
@@ -222,7 +222,7 @@ export default function CollectorPickups() {
         </section>
 
         <section className="dashboard-section" aria-labelledby="completed-heading">
-          <h2 id="completed-heading">Completed collections</h2>
+          <h2 id="completed-heading">Completed Collections</h2>
           {completed.length === 0 ? (
             <p className="empty-state">No completed collections yet.</p>
           ) : (
